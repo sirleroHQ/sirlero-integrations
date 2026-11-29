@@ -28,3 +28,5 @@ if (page.next_cursor) {
   console.log(nextPage.results);
 }
 ```
+
+Two additional skills cover [reading and citing a story](skills/read-sirlero-story/SKILL.md) and [connecting a catalog client](skills/connect-sirlero-catalog/SKILL.md). Select either directory name with the same `--skill` installation option.
